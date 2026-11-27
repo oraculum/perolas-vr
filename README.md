@@ -315,6 +315,8 @@ Damon: Daqui a pouco eu vou morrer com esse sonho. Diogo: Vai mesmo kkkkkkkkkkkk
 Diogo: você quer uma dica? muda essa meta! (Diogo não confiava que o Fernando iria perder 30kg)
 
 Pergunta do diogo para a Leticia: Você cagou? 2026-03-25
+
+Amanda: Como que vou pagar café se estou se não tenho dinheiro? - Diogo: era só ter vindo trabalhar! - 2026-11-27
 ___________________________________________________________
 
 # Perolas Lemos/Leminha
@@ -707,6 +709,7 @@ ____________________________________________________________
 - Olha ali o macaco Diogo! - 23/10/2025
 - Vocês cismam com essa questão de racismo, eu trato os 'pretos' tão bem - 24/07/2026
 - João: Quem é o rei do rock? - Amanda: Michael Jackson - 18/08/2026
+- Diogo estou saindo por causa de você ficar falando que quem programa com IA não é programador - 2026-11-27
 -----------
 
 # Elvirinho / Vitor
