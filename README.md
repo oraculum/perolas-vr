@@ -317,6 +317,8 @@ Diogo: você quer uma dica? muda essa meta! (Diogo não confiava que o Fernando 
 Pergunta do diogo para a Leticia: Você cagou? 2026-03-25
 
 Amanda: Como que vou pagar café se estou se não tenho dinheiro? - Diogo: era só ter vindo trabalhar! - 2026-11-27
+
+o lemos é muito birrento - 2026-12-15
 ___________________________________________________________
 
 # Perolas Lemos/Leminha
