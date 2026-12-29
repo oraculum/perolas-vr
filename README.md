@@ -763,3 +763,4 @@ ____________________________________________________________
 # Perolas da Emily
 
 - Damon: Olha a emily, ta muito fitness, comendo lanchinho, tava igual a mim, Emily: você também tava fazendo isso? Damon: Tava sim, eu emagreci pra caramba, perdi 10 kg - Emily: Você emagreceu??????
+- Damon: Oh ta emagrecendo, ta parecendo o Fernandinho. Emily: Nuss, ta me chamando de gorda e cabeçuda?
